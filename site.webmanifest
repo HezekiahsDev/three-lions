@@ -1,0 +1,13 @@
+{
+  "name": "Three Lions Entertainment",
+  "short_name": "Three Lions",
+  "description": "Independent music label giving hidden voices a platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10110f",
+  "theme_color": "#10110f",
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

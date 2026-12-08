@@ -4,13 +4,175 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#10110f" />
+    <title>
+      Three Lions Entertainment — Independent Music Label in Indianapolis
+    </title>
     <meta
       name="description"
-      content="Three Lions Entertainment is an independent music label giving hidden voices a platform. Rooted in Indianapolis, connected to the world."
+      content="Three Lions Entertainment is an independent music label giving hidden voices a platform. Music production, artist management and studio recording. Rooted in Indianapolis, connected to the world."
     />
-    <title>Three Lions Entertainment — Hear what’s next</title>
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://threelionsent.vercel.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Three Lions Entertainment" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://threelionsent.vercel.app/" />
+    <meta
+      property="og:title"
+      content="Three Lions Entertainment — Hear what’s next"
+    />
+    <meta
+      property="og:description"
+      content="An independent music label giving hidden voices a platform. Rooted in Indianapolis, connected to the world."
+    />
+    <meta
+      property="og:image"
+      content="https://threelionsent.vercel.app/assets/images/og-image.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Three Lions Entertainment logo beside the Genesis — The EP cover"
+    />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Three Lions Entertainment — Hear what’s next"
+    />
+    <meta
+      name="twitter:description"
+      content="An independent music label giving hidden voices a platform. Rooted in Indianapolis, connected to the world."
+    />
+    <meta
+      name="twitter:image"
+      content="https://threelionsent.vercel.app/assets/images/og-image.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Three Lions Entertainment logo beside the Genesis — The EP cover"
+    />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/icons/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Performance -->
+    <link
+      rel="preload"
+      href="/assets/fonts/space-grotesk-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/dm-sans-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script src="/js/main.js" defer></script>
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://threelionsent.vercel.app/#organization",
+            "name": "Three Lions Entertainment",
+            "alternateName": "Three Lions Ent.",
+            "url": "https://threelionsent.vercel.app/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://threelionsent.vercel.app/assets/images/logo.png",
+              "width": 960,
+              "height": 960
+            },
+            "image": "https://threelionsent.vercel.app/assets/images/og-image.jpg",
+            "description": "Independent music label giving hidden voices a platform. Music production, artist management and studio recording.",
+            "slogan": "One tree. Two branches. Infinite voices.",
+            "founder": {
+              "@id": "https://threelionsent.vercel.app/#israel-lion"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Indianapolis",
+              "addressRegion": "IN",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "booking",
+                "telephone": "+1-317-439-5839",
+                "areaServed": "Worldwide",
+                "availableLanguage": "English"
+              },
+              {
+                "@type": "ContactPoint",
+                "contactType": "customer service",
+                "telephone": "+1-313-782-3379",
+                "areaServed": "Worldwide",
+                "availableLanguage": "English"
+              }
+            ],
+            "knowsAbout": [
+              "Music production",
+              "Artist management",
+              "Studio recording"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://threelionsent.vercel.app/#israel-lion",
+            "name": "Israel Lion",
+            "jobTitle": "Founder",
+            "description": "Music executive, singer and songwriter.",
+            "worksFor": {
+              "@id": "https://threelionsent.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "MusicAlbum",
+            "name": "Genesis — The EP",
+            "albumReleaseType": "https://schema.org/EPRelease",
+            "image": "https://threelionsent.vercel.app/assets/images/genesis-the-ep.jpeg",
+            "byArtist": {
+              "@id": "https://threelionsent.vercel.app/#israel-lion"
+            },
+            "recordLabel": {
+              "@id": "https://threelionsent.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://threelionsent.vercel.app/#website",
+            "url": "https://threelionsent.vercel.app/",
+            "name": "Three Lions Entertainment",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://threelionsent.vercel.app/#organization"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -18,7 +180,12 @@
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Three Lions Entertainment home">
         <span class="brand-mark" aria-hidden="true">
-          <img src="ThreeLions.png" alt="" />
+          <img
+            src="/assets/images/logo-mark.png"
+            width="74"
+            height="74"
+            alt=""
+          />
         </span>
         <span class="brand-name">THREE LIONS<span>ENTERTAINMENT</span></span>
       </a>
@@ -89,7 +256,9 @@
           <div class="art-sticker">SOUND<br />WITHOUT<br />BORDERS</div>
           <img
             class="genesis-cover"
-            src="assets/genesis-the-ep.jpeg"
+            src="/assets/images/genesis-the-ep.jpeg"
+            width="1080"
+            height="1080"
             alt="Genesis — The EP cover artwork"
             fetchpriority="high"
           />
@@ -289,7 +458,9 @@
           <div class="artist-visual">
             <div class="visual-frame">
               <img
-                src="assets/genesis-the-ep.jpeg"
+                src="/assets/images/genesis-the-ep.jpeg"
+                width="1080"
+                height="1080"
                 alt="Genesis — The EP, a Three Lions Entertainment release"
                 loading="lazy"
               />
@@ -322,7 +493,9 @@
             </div>
             <div class="release-strip">
               <img
-                src="assets/genesis-the-ep.jpeg"
+                src="/assets/images/genesis-the-ep.jpeg"
+                width="1080"
+                height="1080"
                 alt=""
                 loading="lazy"
               />
@@ -367,9 +540,24 @@
           </div>
           <div class="producer-grid" aria-label="Featured producers">
             <article class="producer-card">
+              <div
+                class="producer-art producer-art-monogram"
+                aria-hidden="true"
+              >
+                <span>IL</span>
+                <i>THREE LIONS ENTERTAINMENT</i>
+              </div>
+              <div class="producer-info">
+                <p class="producer-status">PRODUCER</p>
+                <h3>ILion</h3>
+              </div>
+            </article>
+            <article class="producer-card">
               <div class="producer-art">
                 <img
-                  src="assets/skyboibeatz-concept.jpg"
+                  src="/assets/images/skyboibeatz-concept.jpg"
+                  width="686"
+                  height="858"
                   alt="AI-generated studio concept image, not a likeness of Skyboibeatz"
                   loading="lazy"
                 />
@@ -382,7 +570,9 @@
             <article class="producer-card">
               <div class="producer-art">
                 <img
-                  src="assets/bas-beat-concept.jpg"
+                  src="/assets/images/bas-beat-concept.jpg"
+                  width="686"
+                  height="858"
                   alt="AI-generated studio concept image, not a likeness of BAS beat"
                   loading="lazy"
                 />
@@ -390,19 +580,6 @@
               <div class="producer-info">
                 <p class="producer-status">PRODUCER</p>
                 <h3>BAS beat</h3>
-              </div>
-            </article>
-            <article class="producer-card">
-              <div class="producer-art">
-                <img
-                  src="assets/genesis-the-ep.jpeg"
-                  alt="Genesis — The EP cover artwork for ILion"
-                  loading="lazy"
-                />
-              </div>
-              <div class="producer-info">
-                <p class="producer-status">PRODUCER · ARTIST</p>
-                <h3>ILion</h3>
               </div>
             </article>
           </div>
@@ -484,7 +661,9 @@
         <div class="gallery-grid">
           <figure class="gallery-item gallery-cover">
             <img
-              src="assets/genesis-the-ep.jpeg"
+              src="/assets/images/genesis-the-ep.jpeg"
+              width="1080"
+              height="1080"
               alt="Genesis — The EP cover artwork"
               loading="lazy"
             />
@@ -494,7 +673,9 @@
           </figure>
           <figure class="gallery-item gallery-stage">
             <img
-              src="assets/live-show.jpg"
+              src="/assets/images/live-show.jpg"
+              width="1000"
+              height="667"
               alt="A live music crowd lit by the stage"
               loading="lazy"
             />
@@ -594,7 +775,12 @@
           aria-label="Three Lions Entertainment home"
         >
           <span class="brand-mark" aria-hidden="true">
-            <img src="ThreeLions.png" alt="" />
+            <img
+              src="/assets/images/logo-mark.png"
+              width="74"
+              height="74"
+              alt=""
+            />
           </span>
           <span class="brand-name">THREE LIONS<span>ENTERTAINMENT</span></span>
         </a>
