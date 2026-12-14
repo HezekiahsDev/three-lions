@@ -10,4 +10,29 @@
     <image:image><image:loc>https://threelionsent.vercel.app/assets/images/live-show.jpg</image:loc></image:image>
     <image:image><image:loc>https://threelionsent.vercel.app/assets/images/logo.png</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://threelionsent.vercel.app/label.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://threelionsent.vercel.app/artists.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://threelionsent.vercel.app/journal.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://threelionsent.vercel.app/gallery.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://threelionsent.vercel.app/contact.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

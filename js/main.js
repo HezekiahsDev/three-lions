@@ -18,24 +18,26 @@ navigation.addEventListener("click", (event) => {
   }
 });
 
-bookingForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!bookingForm.reportValidity()) return;
+if (bookingForm) {
+  bookingForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!bookingForm.reportValidity()) return;
 
-  const details = new FormData(bookingForm);
-  const message = [
-    `Hello, my name is ${details.get("name")}.`,
-    `Email: ${details.get("email")}.`,
-    `I'm reaching out about: ${details.get("inquiry")}.`,
-    "",
-    details.get("message"),
-  ].join("\n");
-  const smsLink = document.createElement("a");
-  smsLink.href = `sms:+13174395839?body=${encodeURIComponent(message)}`;
-  smsLink.click();
+    const details = new FormData(bookingForm);
+    const message = [
+      `Hello, my name is ${details.get("name")}.`,
+      `Email: ${details.get("email")}.`,
+      `I'm reaching out about: ${details.get("inquiry")}.`,
+      "",
+      details.get("message"),
+    ].join("\n");
+    const smsLink = document.createElement("a");
+    smsLink.href = `sms:+13174395839?body=${encodeURIComponent(message)}`;
+    smsLink.click();
 
-  formNote.textContent = "Your SMS app should open with your enquiry ready. If it doesn’t, call +1 317 439 5839 or +1 313 782 3379.";
-  formNote.setAttribute("role", "status");
-});
+    formNote.textContent = "Your SMS app should open with your enquiry ready. If it doesn’t, call +1 317 439 5839 or +1 313 782 3379.";
+    formNote.setAttribute("role", "status");
+  });
+}
 
 document.querySelector("#current-year").textContent = String(new Date().getFullYear());

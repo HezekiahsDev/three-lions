@@ -240,6 +240,7 @@ p {
 }
 .hero h1 span,
 .display-heading span,
+.artist-copy h1 span,
 .artist-copy h2 span {
   color: var(--accent);
 }
@@ -732,6 +733,7 @@ p {
   margin-bottom: 18px;
   color: #96988e;
 }
+.artist-copy h1,
 .artist-copy h2 {
   margin: 0 0 19px;
   font-family: var(--font-display);
@@ -830,7 +832,8 @@ p {
 .producer-grid {
   display: grid;
   margin-top: 48px;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 460px;
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
 }
 .producer-card {
@@ -1283,17 +1286,8 @@ p {
   .artist-feature {
     gap: 6%;
   }
-  .producer-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
   .producer-card {
     padding: 12px;
-  }
-  .producer-card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    width: calc((100% - 16px) / 2);
-    justify-self: center;
   }
   .journal-grid {
     grid-template-columns: 1fr;
