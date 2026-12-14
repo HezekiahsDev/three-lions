@@ -303,6 +303,10 @@ p {
   font-size: 8px;
   place-items: center;
 }
+.play-icon svg {
+  width: 10px;
+  height: 10px;
+}
 .hero-footnote {
   display: flex;
   margin-top: 76px;
@@ -954,7 +958,7 @@ p {
   width: 130px;
   height: 130px;
 }
-.journal-art > span {
+.journal-art > span:first-child {
   position: absolute;
   top: 14px;
   left: 15px;
@@ -962,10 +966,16 @@ p {
   font-size: 8px;
   letter-spacing: 0.13em;
 }
-.journal-art i {
+.journal-icon {
   z-index: 1;
+  display: block;
   font-size: 80px;
-  font-style: normal;
+  line-height: 1;
+}
+.journal-icon svg {
+  display: block;
+  width: 1em;
+  height: 1em;
 }
 .journal-art-gold {
   background: #a76e37;
@@ -975,8 +985,7 @@ p {
 .journal-art-gold::after {
   border-color: rgba(255, 232, 175, 0.42);
 }
-.journal-art-gold i {
-  font-family: Georgia, serif;
+.journal-art-gold .journal-icon {
   font-size: 88px;
 }
 .journal-content {
@@ -1078,8 +1087,14 @@ p {
   color: var(--ink);
 }
 .gallery-spark {
-  font-size: 36px;
-  line-height: 1;
+  display: block;
+  width: 36px;
+  height: 36px;
+}
+.gallery-spark svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .gallery-note p {
   margin: auto 0;
@@ -1314,6 +1329,9 @@ p {
   .section-pad {
     padding-block: 76px;
   }
+  .services.section-pad {
+    padding-block: 52px;
+  }
   .site-header {
     top: 0;
     width: 100%;
@@ -1540,6 +1558,10 @@ p {
     align-items: flex-start;
     gap: 17px;
   }
+  .services-heading {
+    margin-top: 24px;
+    gap: 12px;
+  }
   .services-heading > p,
   .journal-heading > p,
   .gallery-heading > p,
@@ -1547,13 +1569,13 @@ p {
     font-size: 11px;
   }
   .service-grid {
-    margin-top: 35px;
+    margin-top: 24px;
     grid-template-columns: 1fr;
   }
   .service-card,
   .service-card + .service-card {
     min-height: initial;
-    padding: 25px 32px 27px 0;
+    padding: 18px 32px 20px 0;
     border: 0;
     border-bottom: 1px solid rgba(16, 17, 15, 0.2);
   }
@@ -1567,7 +1589,7 @@ p {
   .service-icon {
     width: 38px;
     height: 38px;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
   .service-icon svg {
     width: 36px;
@@ -1657,7 +1679,7 @@ p {
     width: 82px;
     height: 82px;
   }
-  .journal-art i {
+  .journal-icon {
     font-size: 58px;
   }
   .journal-content {
@@ -1695,7 +1717,8 @@ p {
     grid-column: span 2;
   }
   .gallery-spark {
-    font-size: 27px;
+    width: 27px;
+    height: 27px;
   }
   .gallery-note p {
     font-size: 25px;
