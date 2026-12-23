@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://threelionsent.vercel.app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://threelionsent.vercel.app/assets/images/genesis-the-ep.jpeg</image:loc></image:image>
@@ -11,32 +11,32 @@
     <image:image><image:loc>https://threelionsent.vercel.app/assets/images/logo.png</image:loc></image:image>
   </url>
   <url>
-    <loc>https://threelionsent.vercel.app/label.html</loc>
+    <loc>https://threelionsent.vercel.app/label</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://threelionsent.vercel.app/artists.html</loc>
+    <loc>https://threelionsent.vercel.app/artists</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://threelionsent.vercel.app/journal.html</loc>
+    <loc>https://threelionsent.vercel.app/journal</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://threelionsent.vercel.app/gallery.html</loc>
+    <loc>https://threelionsent.vercel.app/gallery</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://threelionsent.vercel.app/contact.html</loc>
+    <loc>https://threelionsent.vercel.app/contact</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://threelionsent.vercel.app/skyboibeatz.html</loc>
+    <loc>https://threelionsent.vercel.app/skyboibeatz</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
